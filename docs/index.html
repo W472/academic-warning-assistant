@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高校学业预警与智能学习助手</title>
+<meta name="description" content="吴道仁（WDR）· 高校学业预警与智能学习助手">
+<style>
+:root{--navy:#16232F;--body:#2A3138;--grey:#68737E;--line:#E3EAF1;--bg:#F6F8FB;--blue:#2C6D9E;--green:#2A6459;--gold:#9A7B4F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--body);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hero{background:linear-gradient(135deg,#16232F 0%,#1E3547 55%,#254A5C 100%);color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 56px),repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 56px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.tagline{font-size:12px;letter-spacing:3px;color:#8FB6C9;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:40px;line-height:1.2;letter-spacing:-.5px;font-weight:700}
+h1 .accent{color:#7FC8E8}
+.hero p.lead{margin-top:16px;font-size:15.5px;color:#CBD9E2;max-width:760px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:12.5px;padding:5px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#DCE7EE;background:rgba(255,255,255,.06)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;font-size:14px;font-weight:600;border:1px solid rgba(255,255,255,.28);color:#fff;transition:.18s}
+.btn:hover{background:rgba(255,255,255,.12)}
+.btn.primary{background:#2C6D9E;border-color:#2C6D9E}
+.btn.primary:hover{background:#357FB5}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:-34px 0 0;position:relative;z-index:2;box-shadow:0 10px 30px rgba(22,35,47,.07)}
+.stat{background:#fff;padding:20px 22px}
+.stat b{display:block;font-size:26px;color:var(--navy);letter-spacing:-.4px}
+.stat span{font-size:12.5px;color:var(--grey)}
+section{padding:52px 0 8px}
+h2{font-size:21px;color:var(--navy);font-weight:700;letter-spacing:.3px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+h2:before{content:"";width:4px;height:20px;background:var(--blue);border-radius:2px}
+h2 em{font-style:normal;font-size:12px;color:#A9B7C4;letter-spacing:2px;font-weight:500;margin-left:auto;text-transform:uppercase}
+.sub{color:var(--grey);font-size:14px;margin:8px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 22px 20px;transition:.18s;display:flex;flex-direction:column}
+.card:hover{box-shadow:0 12px 28px rgba(22,35,47,.09);transform:translateY(-2px);border-color:#D3DFEA}
+.card .k{font-size:11.5px;letter-spacing:2px;color:#9BAAB8;text-transform:uppercase}
+.card h3{font-size:17px;color:var(--navy);margin:6px 0 8px;line-height:1.45}
+.card p{font-size:13.5px;color:var(--grey);flex:1}
+.card .links{margin-top:14px;display:flex;gap:14px;font-size:13px;font-weight:600}
+.card .links a:last-child{color:var(--grey);font-weight:500}
+.rows{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.row{display:flex;align-items:baseline;gap:14px;padding:13px 20px;border-top:1px solid #F0F4F8;font-size:14px}
+.row:first-child{border-top:0}
+.row b{color:var(--navy);font-weight:600;min-width:190px}
+.row span{color:var(--grey);font-size:13px;flex:1}
+.row a{font-size:12.5px;white-space:nowrap}
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:26px}
+@media(max-width:820px){.two{grid-template-columns:1fr}h1{font-size:30px}}
+.note{background:#FBFCFE;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:0 10px 10px 0;padding:16px 18px;font-size:13.5px;color:#4A5663}
+.ol{counter-reset:s;list-style:none}
+.ol li{counter-increment:s;position:relative;padding:0 0 18px 44px;font-size:14px}
+.ol li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:1px;width:30px;height:30px;border-radius:8px;background:#EEF3F8;color:var(--blue);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.ol li b{color:var(--navy);display:block;font-size:14.5px;margin-bottom:2px}
+.ol li p{color:var(--grey);font-size:13.5px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.shots img{width:100%;border-radius:10px;border:1px solid var(--line);background:#fff}
+.shots figure{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px}
+.shots figcaption{font-size:12px;color:var(--grey);padding:6px 4px 2px}
+.demo-gif{width:100%;border-radius:12px;border:1px solid var(--line);background:#fff;display:block}
+pre{background:#16232F;color:#D6E4EE;padding:16px 18px;border-radius:10px;overflow-x:auto;font-size:12.8px;line-height:1.7;font-family:ui-monospace,Consolas,monospace}
+code{font-family:ui-monospace,Consolas,monospace;background:#EEF3F8;padding:1px 5px;border-radius:4px;font-size:12.8px;color:#2C6D9E}
+.kv{display:grid;grid-template-columns:120px 1fr;gap:8px 16px;font-size:13.5px}
+.kv dt{color:#93A3B2}
+.kv dd{color:var(--body)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:#93A3B2;font-size:12.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.badge{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;background:#EAF3EF;color:#2A6459;border:1px solid #CFE4DC;margin-left:8px;vertical-align:2px}
+.badge.warn{background:#FBF3E7;color:#8A6634;border-color:#EBDCC2}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div class="tagline">Graduation Project · 2027</div>
+  <h1>高校学业预警与智能学习助手</h1>
+  <p class="lead">毕业设计 · 独立开发。学业预警普遍依赖期末成绩，等成绩出来已滞后一个学期，干预窗口已经过去。系统以答题序列与作业记录为输入，在学期中输出预警名单与可执行的补强建议。</p>
+  <div class="chips"><span class="chip">SimpleKT</span><span class="chip">LightGBM</span><span class="chip">ONNX Runtime</span><span class="chip">FastAPI</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Vue3</span></div>
+  <div class="btns">
+    <a class="btn primary" href="#demo">查看演示</a>
+    <a class="btn" href="https://github.com/W472/academic-warning-assistant" target="_blank" rel="noopener">源代码</a>
+    <a class="btn" href="https://w472.github.io/">← 返回主页</a>
+  </div>
+</div></header>
+<div class="wrap"><div class="stats"><div class="stat"><b>0.78+</b><span>预警 AUC</span></div><div class="stat"><b>85%+</b><span>召回</span></div><div class="stat"><b>0.80+</b><span>F1</span></div><div class="stat"><b>≤50ms</b><span>单次推理</span></div></div></div>
+<main class="wrap">
+  <section><h2>解决什么问题<em>Problem</em></h2><p class="sub">预警的价值取决于时间：期末后再预警只能追责，学期中预警才能干预。因此输入必须是过程性数据（答题序列、作业记录），而不是成绩单。</p></section>
+  <section><h2>怎么做的<em>Approach</em></h2><ol class="ol"><li><b>问题拆解</b><p>知识追踪回答「哪个知识点没掌握」，预警分类回答「这个学生会不会挂」。两段任务串联，而不是端到端一个黑盒。</p></li><li><b>模型</b><p>SimpleKT 以自注意力编码答题序列，纳入题目难度与知识点关联，输出逐知识点掌握度；LightGBM 以掌握度曲线特征叠加作业统计做二分类。</p></li><li><b>部署</b><p>模型导出 ONNX 由 ONNX Runtime 加载，单次推理 ≤50ms，避免线上服务背 PyTorch。</p></li><li><b>阈值取向</b><p>按召回优先设定阈值：漏报的代价是学生失去干预窗口，误报只是多一次教师确认。</p></li></ol></section>
+  
+  <section id="demo"><h2>演示<em>Demo</em></h2><div class="note">毕业设计进行中（2026.09–2027.06）。论文与完整源码按学校答辩要求暂不公开，此处公开设计说明与指标口径；答辩后可开放仓库与演示录屏。</div></section>
+  <section><h2>本地运行<em>Run</em></h2><pre># 设计说明与接口约定见仓库 README
+# 代码与演示将在答辩后开放
+git clone https://github.com/W472/academic-warning-assistant.git</pre></section>
+</main>
+<footer><div class="wrap"><span>吴道仁 WDR · 贵州黔南科技学院 计算机科学与技术 · 2027 届</span><span><a href="https://w472.github.io/">← 返回主页</a></span></div></footer>
+</body>
+</html>
