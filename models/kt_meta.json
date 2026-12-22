@@ -1,0 +1,7 @@
+{
+  "vocab_path": "D:\\桌面d\\smart-learning-assistant\\models\\kt_vocab.json",
+  "onnx_path": "D:\\桌面d\\smart-learning-assistant\\models\\simple_kt.onnx",
+  "baseline_onnx_path": "D:\\桌面d\\smart-learning-assistant\\models\\simple_kt_baseline.onnx",
+  "use_behavior_gate": true,
+  "opset": 13
+}

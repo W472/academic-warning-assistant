@@ -1,0 +1,35 @@
+{
+  "dataset": "D:\\桌面d\\smart-learning-assistant\\data\\school.csv",
+  "split_by_student": true,
+  "students": {
+    "train": 840,
+    "val": 180,
+    "test": 180
+  },
+  "baseline": {
+    "best_val_auc": 0.7777054635052515,
+    "best_epoch": 41,
+    "test": {
+      "auc": 0.7757831462993869,
+      "accuracy": 0.7692151590482472,
+      "n_transitions": 19711
+    }
+  },
+  "improved": {
+    "best_val_auc": 0.813136574592144,
+    "best_epoch": 57,
+    "test": {
+      "auc": 0.8051918258345614,
+      "accuracy": 0.7855004819643854,
+      "n_transitions": 19711
+    }
+  },
+  "absolute_improvement": 0.029408679535174453,
+  "relative_improvement": 0.03790837642640045,
+  "targets": {
+    "auc_target": 0.78,
+    "improve_ratio_target": 0.03,
+    "auc_met": true,
+    "improvement_met": true
+  }
+}

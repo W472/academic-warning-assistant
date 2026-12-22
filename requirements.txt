@@ -1,0 +1,24 @@
+# Web 框架
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+python-dotenv>=1.0
+
+# 数据与机器学习
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+lightgbm>=4.3
+shap>=0.45
+torch>=2.2          # SimpleKT 训练用，推理阶段走 ONNX Runtime CPU
+onnxruntime>=1.17
+
+# 存储
+sqlalchemy>=2.0
+pymysql>=1.1
+redis>=5.0
+
+# 工具
+tqdm>=4.66
+matplotlib>=3.8
+seaborn>=0.13

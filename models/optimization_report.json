@@ -1,0 +1,53 @@
+{
+  "n_students": 180,
+  "A_evidence_calibration": {
+    "knowledge_point_stats": 2121,
+    "flagged_before": 0,
+    "flagged_after": 63,
+    "flag_rate_before": 0.0,
+    "flag_rate_after": 0.0297
+  },
+  "B_recommendation": {
+    "students_with_recommendation": 99,
+    "v1_rule": {
+      "items": 968,
+      "avg_gain": 0.5653,
+      "avg_pred_success": 0.4961,
+      "avg_kp_coverage": 6.465,
+      "difficulty_dist": {
+        "basic": 309,
+        "consolidation": 574,
+        "challenge": 85
+      }
+    },
+    "v2_expected_gain": {
+      "items": 982,
+      "avg_gain": 0.5852,
+      "avg_pred_success": 0.4957,
+      "avg_kp_coverage": 5.98,
+      "difficulty_dist": {
+        "basic": 290,
+        "consolidation": 660,
+        "challenge": 32
+      }
+    }
+  },
+  "C_rule_channel": {
+    "model_level_dist": {
+      "low": 83,
+      "medium": 7,
+      "high": 90
+    },
+    "rule_override": {
+      "low_to_medium": 3,
+      "medium_to_medium_rule": 0,
+      "high": 0
+    },
+    "rule_constants": {
+      "RULE_MASTERY_MEAN": 0.45,
+      "RULE_RECENT_ACC": 0.55,
+      "RULE_WEAK_KP_COUNT": 4,
+      "RULE_LOW_ACTIVITY": 10
+    }
+  }
+}
